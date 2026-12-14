@@ -1,4 +1,4 @@
-// SAST study tool: flashcards, quiz, speed round and plate drill.
+// CHP study tool: flashcards, quiz, speed round and plate drill.
 (() => {
   const DECKS = {
     alphabet: { name: 'Phonetic Alphabet', front: 'Letter', back: 'Code word', items: ALPHABET },

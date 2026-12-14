@@ -1,4 +1,4 @@
-// SAST radio reference data. Phonetic alphabet (ICAO and NATO) and the Project Tropics RP 10 code handbook.
+// CHP radio reference data. Phonetic alphabet (ICAO and NATO) and the Project Tropics RP 10 code handbook.
 const ALPHABET = [
   ['A', 'Alfa'], ['B', 'Bravo'], ['C', 'Charlie'], ['D', 'Delta'], ['E', 'Echo'], ['F', 'Foxtrot'],
   ['G', 'Golf'], ['H', 'Hotel'], ['I', 'India'], ['J', 'Juliett'], ['K', 'Kilo'], ['L', 'Lima'],

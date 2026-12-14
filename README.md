@@ -1,6 +1,6 @@
-# SAST Radio Reference
+# CHP Radio Reference
 
-Radio reference and study tool for the San Andreas State Troopers on Project Tropics RP.
+Radio reference and study tool for the California Highway Patrol on Project Tropics RP.
 
 - **Phonetic Alphabet**: letters, numbers and a spell it out tool
 - **10 Codes**: the full server 10 code handbook with search
